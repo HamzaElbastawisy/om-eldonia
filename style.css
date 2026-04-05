@@ -1,0 +1,31 @@
+body{
+    background-color: beige;
+    font-family:'Courier New', Courier, monospace;
+}
+h1{
+    color: grey;
+    font-family: monospace;
+}
+h2{
+    color: grey;
+    font-family: monospace;
+}
+a{
+    color: blue;
+}
+nav ul{
+    border-style: solid;
+    border-color: seashell;
+    border-radius: 10px;
+    background-color: chocolate;
+    border-width: 2px;
+    padding: 10px;
+}
+nav ul li{
+    list-style-type: none;
+    display: inline;
+    margin-right: 10px;
+    margin-left: 10px;
+    color: papayawhip;
+    padding: 10px;
+}
